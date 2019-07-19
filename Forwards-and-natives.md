@@ -10,17 +10,8 @@ public void Activity_OnGetClientTime(int client, int recentTime, int totalTime)
 ```csharp
 #include <activity>
 
-int recent;
-if (Activity_GetClientRecentTime(client, recent))
-{
-	// returns player's recent time (past 2 weeks).
-}
-
-int total;
-if (Activity_GetClientTotalTime(client, total))
-{
-	// returns player's total time.
-}
+int recent = Activity_GetClientRecentTime(client); // returns player's recent time (past 2 weeks).
+int total = Activity_GetClientTotalTime(client); // returns player's total time.
 ```
 
 Do not call these natives when the player connects - before Activity_OnGetClientTime function triggers: the recent time and the total time will be always 0. Use Activity_OnGetClientTime function to get the client's time on connect.
