@@ -23,4 +23,4 @@ if (Activity_GetClientTotalTime(client, total))
 }
 ```
 
-Do not call these natives in OnClientConnect, OnClientConnected, OnClientAuthorized, OnClientPutInServer, OnClientPreAdminCheck or OnClientPostAdminCheck. You have Activity_OnGetClientTime function to get the client's data on connect.
+Do not call these natives in OnClientConnect, OnClientConnected, OnClientAuthorized, OnClientPutInServer, OnClientPreAdminCheck or OnClientPostAdminCheck. You have Activity_OnGetClientTime function to get the client's time on connect.
