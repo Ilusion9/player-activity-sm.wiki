@@ -1,4 +1,4 @@
-Forwards:
+## How to use plugin's forwards
 ```csharp
 public void Activity_OnGetClientTime(int client, int recentTime, int totalTime)
 {
@@ -6,7 +6,7 @@ public void Activity_OnGetClientTime(int client, int recentTime, int totalTime)
 }
 ```
 
-Natives:
+## How to use plugin's natives
 ```csharp
 #include <activity>
 
@@ -22,3 +22,5 @@ if (Activity_GetClientTotalTime(client, total))
 	// returns player's total time.
 }
 ```
+
+Do not call these natives in OnClientConnect, OnClientConnected, OnClientAuthorized, OnClientPutInServer, OnClientPreAdminCheck or OnClientPostAdminCheck. You have Activity_OnGetClientTime function to get the client's data on connect.
