@@ -2,7 +2,7 @@
 ```csharp
 public void Activity_OnGetClientTime(int client, int recentTime, int totalTime)
 {
-	// called when Activity plugin gets player's time.
+	// called when Activity plugin retrieves player's time - after player connects.
 }
 ```
 
