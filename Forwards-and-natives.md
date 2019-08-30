@@ -23,4 +23,4 @@ if (Activity_GetClientTotalTime(client, total))
 }
 ```
 
-Do not call these natives when the player connects - before Activity_OnGetClientTime function triggers: the recent time and the total time will be always 0. Use Activity_OnGetClientTime function to get the client's time on connect.
+Do not call these natives when the player connects - before Activity_OnFetchClientTime function triggers: the recent time and the total time will be always 0. Use Activity_OnFetchClientTime function to get the client's time on connect.
