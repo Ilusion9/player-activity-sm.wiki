@@ -1,6 +1,6 @@
 ## How to use plugin's forwards
 ```csharp
-public void Activity_OnGetClientTime(int client, int recentTime, int totalTime)
+public void Activity_OnFetchClientTime(int client, int recentTime, int totalTime)
 {
 	// called when Activity plugin retrieves player's time - after player connects.
 }
