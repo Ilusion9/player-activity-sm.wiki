@@ -13,7 +13,7 @@ public void Activity_OnFetchClientTime(int client, int recentTime, int totalTime
 int recent;
 if (Activity_GetClientRecentTime(client, recent))
 {
-	// get client's recent time in seconds (past two weeks)
+	// get client's recent time in seconds (past month)
 }
 
 int total;
